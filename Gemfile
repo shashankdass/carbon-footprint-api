@@ -51,7 +51,7 @@ gem "httparty"
 gem "kaminari"
 
 # Use rspec for testing
-gem "rspec-rails", "~> 6.0"
+gem "rspec-rails", "~> 8.0"
 gem "factory_bot_rails"
 gem "faker"
 
